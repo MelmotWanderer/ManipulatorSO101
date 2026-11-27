@@ -15,6 +15,7 @@
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/cmake/moveitConfig-version.cmake
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.xml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/launch/demo.launch.py
+/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/launch/launch_manipulator.py
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/launch/move_group.launch.py
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/launch/moveit_rviz.launch.py
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/launch/rsp.launch.py
@@ -26,6 +27,7 @@
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/joint_limits.yaml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/kinematics.yaml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/moveit.rviz
+/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/moveit_controllers.yaml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/pilz_cartesian_limits.yaml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/ros2_controllers.yaml
 /home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/config/so101_new_calib.ros2_control.xacro

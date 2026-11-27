@@ -3,7 +3,7 @@
     <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
 
     <!-- Import so101_new_calib urdf file -->
-    <xacro:include filename="$(find manipulator_description)/urdf/so101_new_calib.urdf" />
+    <xacro:include filename="$(find manipulator_description)/urdf/so101_new_calib.urdf.xacro" />
 
     <!-- Import control_xacro -->
     <xacro:include filename="so101_new_calib.ros2_control.xacro" />

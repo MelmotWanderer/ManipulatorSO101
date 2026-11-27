@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Generated using onshape-to-robot -->
 <!-- Onshape https://cad.onshape.com/documents/7715cc284bb430fe6dab4ffd/w/4fd0791b683777b02f8d975a/e/826c553ede3b7592eb9ca800 -->
-<robot name="so101_new_calib">
+<robot name="so101_new_calib" xmlns:xacro="http://www.ros.org/wiki/xacro">
+<xacro:arg name="controllers_file" default=""/>
   <!-- Materials -->
   <material name="3d_printed">
     <color rgba="1.0 0.82 0.12 1.0"/>
@@ -327,10 +328,7 @@
       </geometry>
     </collision>
   </link>
-<ros2_control name="GazeboSystem" type="system">
-  <hardware>
-    <plugin>gz_ros2_control/GazeboSimSystem</plugin>
-  </hardware>
+
   <!-- Joint from gripper to moving_jaw_so101_v1 -->
   <joint name="gripper" type="revolute">
     <origin xyz="0.0202 0.0188 -0.0234" rpy="1.5708 -5.24284e-08 -1.41553e-15"/>
@@ -385,5 +383,42 @@
     <axis xyz="0 0 1"/>
     <limit effort="10" velocity="10.0" lower="-1.91986" upper="1.91986"/>
   </joint>
- </ros2_control>
+
+  <ros2_control name="GazeboSystem" type="system">
+  <hardware>
+    <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+  </hardware>
+  <joint name="shoulder_pan">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  <joint name="shoulder_lift">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  <joint name="elbow_flex">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  <joint name="wrist_flex">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  <joint name="wrist_roll">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  <joint name="gripper">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+  </joint>
+  </ros2_control>
+  <gazebo>
+
+  <plugin filename="libgz_ros2_control-system"
+          name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/danil/PycharmProjects/Manipulator9000/moveit/config/ros2_controllers.yaml</parameters>
+  </plugin>
+
+</gazebo>
 </robot>
