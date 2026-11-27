@@ -1,0 +1,35 @@
+[0.011s] Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/danil/PycharmProjects/Manipulator9000/manipulator_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description
+[0.213s] -- The C compiler identification is GNU 15.2.0
+[0.969s] -- The CXX compiler identification is GNU 15.2.0
+[1.389s] -- Detecting C compiler ABI info
+[1.543s] -- Detecting C compiler ABI info - done
+[1.552s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.552s] -- Detecting C compile features
+[1.552s] -- Detecting C compile features - done
+[1.562s] -- Detecting CXX compiler ABI info
+[1.752s] -- Detecting CXX compiler ABI info - done
+[1.762s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.762s] -- Detecting CXX compile features
+[1.762s] -- Detecting CXX compile features - done
+[1.770s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.934s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.970s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[1.998s] Traceback (most recent call last):
+[1.998s]   File "/opt/ros/lyrical/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[1.998s]     from catkin_pkg.package import parse_package_string
+[1.998s] ModuleNotFoundError: No module named 'catkin_pkg'
+[2.002s] [31mCMake Error at /opt/ros/lyrical/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[2.002s]   
+[2.002s]   execute_process(/home/danil/PycharmProjects/Manipulator9000/.venv/bin/python3
+[2.002s]   /opt/ros/lyrical/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[2.002s]   /home/danil/PycharmProjects/Manipulator9000/manipulator_description/package.xml
+[2.002s]   /home/danil/PycharmProjects/Manipulator9000/build/manipulator_description/ament_cmake_core/package.cmake)
+[2.002s]   returned error code 1
+[2.002s] Call Stack (most recent call first):
+[2.003s]   /opt/ros/lyrical/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[2.003s]   /opt/ros/lyrical/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[2.003s]   CMakeLists.txt:23 (ament_lint_auto_find_test_dependencies)
+[2.003s] 
+[2.003s] [0m
+[2.003s] -- Configuring incomplete, errors occurred!
+[2.007s] Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/danil/PycharmProjects/Manipulator9000/manipulator_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description

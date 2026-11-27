@@ -1,0 +1,62 @@
+[0.012s] Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/danil/PycharmProjects/Manipulator9000/build/manipulator_description -- -j12 -l12
+[0.046s] Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/danil/PycharmProjects/Manipulator9000/build/manipulator_description -- -j12 -l12
+[0.053s] Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/danil/PycharmProjects/Manipulator9000/build/manipulator_description
+[0.058s] -- Install configuration: ""
+[0.059s] -- Execute custom install script
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/joints_properties.xml
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/scene.xml
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_leader_new_calib.urdf
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib.urdf
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib.xml
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib_camera.urdf
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib_camera.xml
+[0.059s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_old_calib.urdf
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_old_calib.xml
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Handle_SO101.stl
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Trigger_SO101.stl
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Wrist_Roll_SO101.stl
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/base_motor_holder_so101_v1.part
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/base_motor_holder_so101_v1.stl
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/base_so101_v2.part
+[0.060s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/base_so101_v2.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/motor_holder_so101_base_v1.part
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/motor_holder_so101_base_v1.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/motor_holder_so101_wrist_v1.part
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/motor_holder_so101_wrist_v1.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/moving_jaw_so101_v1.part
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/moving_jaw_so101_v1.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/rotation_pitch_so101_v1.part
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/rotation_pitch_so101_v1.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/sts3215_03a_no_horn_v1.part
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/sts3215_03a_no_horn_v1.stl
+[0.061s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/sts3215_03a_v1.part
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/sts3215_03a_v1.stl
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/under_arm_so101_v1.part
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/under_arm_so101_v1.stl
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/upper_arm_so101_v1.part
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/upper_arm_so101_v1.stl
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/waveshare_mounting_plate_so101_v2.part
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/waveshare_mounting_plate_so101_v2.stl
+[0.062s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_camera_mount_so101_v1.stl
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_camera_so101_v1.stl
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_roll_follower_so101_v1.part
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_roll_follower_so101_v1.stl
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_roll_pitch_so101_v2.part
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/wrist_roll_pitch_so101_v2.stl
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/ament_index/resource_index/package_run_dependencies/manipulator_description
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/ament_index/resource_index/parent_prefix_path/manipulator_description
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/environment/ament_prefix_path.sh
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/environment/ament_prefix_path.dsv
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/environment/path.sh
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/environment/path.dsv
+[0.063s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/local_setup.bash
+[0.064s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/local_setup.fish
+[0.064s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/local_setup.sh
+[0.064s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/local_setup.zsh
+[0.064s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/local_setup.dsv
+[0.064s] -- Symlinking: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/package.dsv
+[0.069s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/ament_index/resource_index/packages/manipulator_description
+[0.069s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/cmake/manipulator_descriptionConfig.cmake
+[0.069s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/cmake/manipulator_descriptionConfig-version.cmake
+[0.069s] -- Up-to-date symlink: /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/package.xml
+[0.071s] Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/danil/PycharmProjects/Manipulator9000/build/manipulator_description

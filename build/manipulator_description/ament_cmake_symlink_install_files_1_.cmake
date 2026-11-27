@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/danil/PycharmProjects/Manipulator9000/manipulator_description" FILES "/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/manipulator_description" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")

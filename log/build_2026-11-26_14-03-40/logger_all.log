@@ -1,0 +1,155 @@
+[-1795691018720470784.000s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'moveit']
+[-1795691018720470784.000s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['moveit'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7e4fc9591a90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e4fc95a4440>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e4fc95a4440>>)
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[-1795691018720470784.000s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/danil/PycharmProjects/Manipulator9000'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'ignore_ament_install'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['colcon_pkg']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'colcon_pkg'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['colcon_meta']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'colcon_meta'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['ros']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'ros'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['cmake', 'python']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'cmake'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'python'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extensions ['python_setup_py']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101) by extension 'python_setup_py'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'ignore_ament_install'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['colcon_pkg']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'colcon_pkg'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['colcon_meta']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'colcon_meta'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['ros']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'ros'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['cmake', 'python']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'cmake'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'python'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extensions ['python_setup_py']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(SO101/assets) by extension 'python_setup_py'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extension 'ignore_ament_install'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extensions ['colcon_pkg']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extension 'colcon_pkg'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extensions ['colcon_meta']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extension 'colcon_meta'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extensions ['ros']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulator_description) by extension 'ros'
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.package_identification:Package 'manipulator_description' with type 'ros.ament_cmake' and name 'manipulator_description'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extensions ['ignore', 'ignore_ament_install']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extension 'ignore'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extension 'ignore_ament_install'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extensions ['colcon_pkg']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extension 'colcon_pkg'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extensions ['colcon_meta']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extension 'colcon_meta'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extensions ['ros']
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_identification:_identify(moveit) by extension 'ros'
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.package_identification:Package 'moveit' with type 'ros.ament_cmake' and name 'moveit'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[-1795691018720470784.000s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'manipulator_description' in 'manipulator_description'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_args' from command line to 'None'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_target' from command line to 'None'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_clean_first' from command line to 'False'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'cmake_force_configure' from command line to 'False'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'ament_cmake_args' from command line to 'None'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[-1795691018720470784.000s] Level 5:colcon.colcon_core.verb:set package 'moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.verb:Building package 'moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/danil/PycharmProjects/Manipulator9000/build/moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/danil/PycharmProjects/Manipulator9000/install/moveit', 'merge_install': False, 'path': '/home/danil/PycharmProjects/Manipulator9000/moveit', 'symlink_install': True, 'test_result_base': None}
+[-1795691018720470784.000s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[-1795691018720470784.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[-1795691018720470784.000s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/danil/PycharmProjects/Manipulator9000/moveit' with build type 'ament_cmake'
+[-1795691018720470784.000s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/danil/PycharmProjects/Manipulator9000/moveit'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/danil/PycharmProjects/Manipulator9000/moveit -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/danil/PycharmProjects/Manipulator9000/install/moveit
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/danil/PycharmProjects/Manipulator9000/moveit -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/danil/PycharmProjects/Manipulator9000/install/moveit
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/danil/PycharmProjects/Manipulator9000/build/moveit -- -j12 -l12
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/danil/PycharmProjects/Manipulator9000/build/moveit -- -j12 -l12
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/danil/PycharmProjects/Manipulator9000/build/moveit
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit)
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/danil/PycharmProjects/Manipulator9000/build/moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/danil/PycharmProjects/Manipulator9000/build/moveit
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit' for CMake module files
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit' for CMake config files
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit', 'cmake_prefix_path')
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/hook/cmake_prefix_path.dsv'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/hook/cmake_prefix_path.sh'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/bin'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/lib/pkgconfig/moveit.pc'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/lib/python3.14/site-packages'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/bin'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.dsv'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.sh'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.bash'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.zsh'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/colcon-core/packages/moveit)
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit)
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit' for CMake module files
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit' for CMake config files
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit', 'cmake_prefix_path')
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/hook/cmake_prefix_path.dsv'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/hook/cmake_prefix_path.sh'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/bin'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/lib/pkgconfig/moveit.pc'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/lib/python3.14/site-packages'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:checking '/home/danil/PycharmProjects/Manipulator9000/install/moveit/bin'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.dsv'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.sh'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.bash'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/moveit/package.zsh'
+[-1795691018720470784.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/danil/PycharmProjects/Manipulator9000/install/moveit/share/colcon-core/packages/moveit)
+[-1795691018720470784.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[-1795691018720470784.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[-1795691018720470784.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[-1795691018720470784.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[-1795691018720470784.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[-1795691018720470784.000s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[-1795691018720470784.000s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[-1795691018720470784.000s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/danil/PycharmProjects/Manipulator9000/install/local_setup.sh'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/danil/PycharmProjects/Manipulator9000/install/_local_setup_util_sh.py'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/danil/PycharmProjects/Manipulator9000/install/setup.sh'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/danil/PycharmProjects/Manipulator9000/install/local_setup.bash'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/danil/PycharmProjects/Manipulator9000/install/setup.bash'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/danil/PycharmProjects/Manipulator9000/install/local_setup.zsh'
+[-1795691018720470784.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/danil/PycharmProjects/Manipulator9000/install/setup.zsh'

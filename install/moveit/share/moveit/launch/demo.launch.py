@@ -1,0 +1,1 @@
+/home/danil/PycharmProjects/Manipulator9000/moveit/launch/demo.launch.py

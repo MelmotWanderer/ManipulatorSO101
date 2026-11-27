@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/danil/PycharmProjects/Manipulator9000/manipulator_description" FILES "/opt/ros/lyrical/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/manipulator_description/environment")

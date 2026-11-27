@@ -1,0 +1,1 @@
+/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description/ament_cmake_core/manipulator_descriptionConfig-version.cmake

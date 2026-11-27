@@ -1,0 +1,6 @@
+source;share/moveit/hook/cmake_prefix_path.dsv
+source;share/moveit/hook/cmake_prefix_path.sh
+source;share/moveit/local_setup.bash
+source;share/moveit/local_setup.dsv
+source;share/moveit/local_setup.sh
+source;share/moveit/local_setup.zsh

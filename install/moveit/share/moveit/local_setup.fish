@@ -1,0 +1,1 @@
+/home/danil/PycharmProjects/Manipulator9000/build/moveit/ament_cmake_environment_hooks/local_setup.fish
