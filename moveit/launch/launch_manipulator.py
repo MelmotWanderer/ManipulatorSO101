@@ -8,9 +8,11 @@ from launch.event_handlers import OnProcessExit
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
 from moveit_configs_utils import MoveItConfigsBuilder
+import xacro
 
 # Имена подгоните под свой проект
 ROBOT_NAME = 'so101_new_calib'            # то же имя, что при генерации в Setup Assistant
+CAMERA_NAME = 'world_camera'
 DESC_PKG = 'manipulator_description'
 MOVEIT_PKG = 'moveit'
 
@@ -19,8 +21,8 @@ def generate_launch_description():
     desc_share = get_package_share_directory(DESC_PKG)
     moveit_share = get_package_share_directory(MOVEIT_PKG)
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
-
-    xacro_file = os.path.join(desc_share, 'urdf', 'so101_new_calib.urdf.xacro')
+    camera_file = xacro.process_file(os.path.join(desc_share, 'urdf', 'camera.urdf.xacro')).toxml()
+    xacro_file = os.path.join(desc_share, 'urdf', 'robot.urdf.xacro')
     controllers_file = os.path.join(moveit_share, 'config', 'ros2_controllers.yaml')
     controllers_file_moveit = os.path.join(moveit_share, 'config', 'moveit_controllers.yaml')
     use_sim_time = {'use_sim_time': True}
@@ -67,11 +69,18 @@ def generate_launch_description():
         output='screen',
     )
 
+    spawn_camera = Node(
+        package='ros_gz_sim',
+        executable='create',
+        arguments=['-string', camera_file, '-name', CAMERA_NAME, '-x', '0', '-y', '0', '-z', '2.5'],
+        output='screen',
+    )
+
     # Время симуляции
-    clock_bridge = Node(
+    bridge = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
-        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock'],
+        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/image_raw@sensor_msgs/msg/Image[gz.msgs.Image'],
         output='screen',
     )
 
@@ -120,8 +129,9 @@ def generate_launch_description():
         gz_resource_path,
         gz_sim,
         robot_state_publisher,
-        clock_bridge,
+        bridge,
         spawn_robot,
+        spawn_camera,
         after_spawn,
         after_jsb,
         move_group,

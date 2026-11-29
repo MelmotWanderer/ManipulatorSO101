@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="world_camera" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <link name="camera_link">
+      <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="1e-5" ixy="0" ixz="0" iyy="1e-5" iyz="0" izz="1e-5"/>
+    </inertial>
+  <visual>
+  <geometry>
+  <box size="0.05 0.03 0.03"/>
+  </geometry>
+  </visual>
+  </link>
+  <joint name="world_camera_optical_joint" type="fixed">
+    <parent link="camera_link"/>
+    <child link="camera_link_optical"/>
+    <origin xyz= "0 0 0" rpy = "${-pi/2} 0 ${-pi/2}"/>
+  </joint>
+  <link name="camera_link_optical"></link>
+  <gazebo reference="camera_optical_joint">
+    <preserveFixedJoint>true</preserveFixedJoint>
+  </gazebo>
+
+  <gazebo><static>true</static></gazebo>
+  <gazebo reference="camera_link">
+ <material>Gazebo/Red</material>
+    <sensor name="world_camera" type="camera">
+      <always_on>true</always_on>
+      <gz_frame_id>camera_link_optical</gz_frame_id>
+      <topic>world_camera/image_raw</topic>
+      <visualize>true</visualize>
+      <update_rate>10</update_rate>
+      <camera>
+        <camera_info_topic>world_camera/camera_info</camera_info_topic>
+        <horizontal_fov>1.089</horizontal_fov>
+        <image>
+          <format>R8G8B8</format>
+          <width>640</width>
+          <height>480</height>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>8.0</far>
+        </clip>
+      </camera>
+      <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+  <render_engine>ogre2</render_engine>
+</plugin>
+    </sensor>
+  </gazebo>
+  </robot>

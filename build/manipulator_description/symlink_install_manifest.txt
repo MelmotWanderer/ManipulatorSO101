@@ -1,12 +1,9 @@
+/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/camera.urdf.xacro
+/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/control_urdf.xacro
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/joints_properties.xml
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/scene.xml
+/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/robot.urdf.xacro
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_leader_new_calib.urdf
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib.urdf.xacro
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib.xml
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib_camera.urdf
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_new_calib_camera.xml
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_old_calib.urdf
-/home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/urdf/so101_old_calib.xml
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Handle_SO101.stl
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Trigger_SO101.stl
 /home/danil/PycharmProjects/Manipulator9000/install/manipulator_description/share/manipulator_description/meshes/Wrist_Roll_SO101.stl
