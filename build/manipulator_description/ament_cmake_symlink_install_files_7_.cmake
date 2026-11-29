@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_files("/home/danil/PycharmProjects/Manipulator9000/manipulator_description" FILES "/home/danil/PycharmProjects/Manipulator9000/build/manipulator_description/ament_cmake_environment_hooks/local_setup.fish" "DESTINATION" "share/manipulator_description")
