@@ -10,7 +10,12 @@
   <material name="sts3215">
     <color rgba="0.1 0.1 0.1 1.0"/>
   </material>
-
+  <link name="world"/>
+  <joint name="world_joint" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+    <origin xyz = "0 0 0" rpy ="0 0 0"/>
+  </joint>
   <!-- Link base -->
   <link name="base_link">
     <inertial>
