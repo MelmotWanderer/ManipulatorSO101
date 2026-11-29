@@ -72,7 +72,7 @@ def generate_launch_description():
     spawn_camera = Node(
         package='ros_gz_sim',
         executable='create',
-        arguments=['-string', camera_file, '-name', CAMERA_NAME, '-x', '0', '-y', '0', '-z', '2.5'],
+        arguments=['-string', camera_file, '-name', CAMERA_NAME, '-x', '0.94', '-y', '0', '-z', '0.51', '-P', '0.54', '-Y', '3.14'],
         output='screen',
     )
 
