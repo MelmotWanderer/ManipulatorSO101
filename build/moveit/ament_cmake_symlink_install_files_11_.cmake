@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_files("/home/danil/PycharmProjects/Manipulator9000/moveit" FILES "/home/danil/PycharmProjects/Manipulator9000/build/moveit/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/moveit")
