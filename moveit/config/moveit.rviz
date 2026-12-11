@@ -218,7 +218,7 @@ Visualization Manager:
         History Policy: Keep Last
         Reliability Policy: Reliable
         Transport Override: ""
-        Value: /world_camera/left_image_raw
+        Value: /world_camera/left/image_raw
       Value: true
     - Class: rviz_default_plugins/Image
       Enabled: true
@@ -233,7 +233,7 @@ Visualization Manager:
         History Policy: Keep Last
         Reliability Policy: Reliable
         Transport Override: ""
-        Value: /world_camera/right_image_raw
+        Value: /world_camera/right/image_raw
       Value: true
   Enabled: true
   Global Options:
@@ -291,5 +291,5 @@ Window Geometry:
   Views:
     collapsed: false
   Width: 1908
-  X: 0
-  Y: 0
+  X: -32
+  Y: -32
