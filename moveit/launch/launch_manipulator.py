@@ -80,7 +80,7 @@ def generate_launch_description():
     bridge = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
-        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/image_raw@sensor_msgs/msg/Image[gz.msgs.Image'],
+        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/left_image_raw@sensor_msgs/msg/Image[gz.msgs.Image', '/world_camera/right_image_raw@sensor_msgs/msg/Image[gz.msgs.Image'],
         output='screen',
     )
 
