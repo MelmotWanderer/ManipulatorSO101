@@ -16,7 +16,6 @@ CAMERA_NAME = 'world_camera'
 DESC_PKG = 'manipulator_description'
 MOVEIT_PKG = 'moveit'
 
-
 def generate_launch_description():
     desc_share = get_package_share_directory(DESC_PKG)
     moveit_share = get_package_share_directory(MOVEIT_PKG)
@@ -42,7 +41,6 @@ def generate_launch_description():
         .to_moveit_configs()
     )
 
-    # Чтобы Gazebo находил меши по package://
     gz_resource_path = SetEnvironmentVariable(
         'GZ_SIM_RESOURCE_PATH', os.path.dirname(desc_share))
 
@@ -61,7 +59,6 @@ def generate_launch_description():
         parameters=[moveit_config.robot_description, use_sim_time],
     )
 
-    # Создаёт робота в Gazebo из топика robot_description
     spawn_robot = Node(
         package='ros_gz_sim',
         executable='create',
@@ -76,15 +73,27 @@ def generate_launch_description():
         output='screen',
     )
 
+    stereo_image_processing = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(get_package_share_directory('stereo_image_proc'), 'launch', 'stereo_image_proc.launch.py')),
+        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true'}.items(),
+    )
+
     # Время симуляции
     bridge = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
-        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/left/image_raw@sensor_msgs/msg/Image[gz.msgs.Image', '/world_camera/right/image_raw@sensor_msgs/msg/Image[gz.msgs.Image'],
+        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/left/image_raw@sensor_msgs/msg/Image[gz.msgs.Image',
+                   '/world_camera/right/image_raw@sensor_msgs/msg/Image[gz.msgs.Image',
+                   '/world_camera/left/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo',
+                   '/world_camera/right/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo'],
+        parameters=[{
+            'qos_overrides./world_camera/left/camera_info.publisher.durability': 'transient_local',
+            'qos_overrides./world_camera/right/camera_info.publisher.durability': 'transient_local',
+        }],
         output='screen',
     )
 
-    # Контроллеры стартуют по цепочке после появления модели
     joint_state_broadcaster = Node(
         package='controller_manager',
         executable='spawner',
@@ -132,6 +141,7 @@ def generate_launch_description():
         bridge,
         spawn_robot,
         spawn_camera,
+        stereo_image_processing,
         after_spawn,
         after_jsb,
         move_group,
