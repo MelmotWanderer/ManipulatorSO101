@@ -103,7 +103,7 @@ def generate_launch_description():
     stereo_image_processing = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
             os.path.join(get_package_share_directory('stereo_image_proc'), 'launch', 'stereo_image_proc.launch.py')),
-        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true', 'disparity_range': '208', 'speckle_size' : '129', 'texture_threshold' : '840', 'uniqueness_ratio' : '2.0'}.items(),
+        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true', 'disparity_range': '240', 'speckle_size' : '129', 'texture_threshold' : '840', 'uniqueness_ratio' : '2.0'}.items(),
     )
 
     # Время симуляции
