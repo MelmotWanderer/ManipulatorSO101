@@ -75,11 +75,11 @@
     <sensor name="left_eye_camera" type="camera">
       <always_on>true</always_on>
       <gz_frame_id>stereo_camera_left_link_optical</gz_frame_id>
-      <topic>world_camera/left_image_raw</topic>
+      <topic>world_camera/left/image_raw</topic>
       <visualize>true</visualize>
       <update_rate>10</update_rate>
       <camera>
-        <camera_info_topic>world_camera/left_camera_info</camera_info_topic>
+        <camera_info_topic>world_camera/left/camera_info</camera_info_topic>
         <horizontal_fov>1.089</horizontal_fov>
         <image>
           <format>R8G8B8</format>
@@ -99,11 +99,11 @@
     <sensor name="right_eye_camera" type="camera">
       <always_on>true</always_on>
       <gz_frame_id>stereo_camera_right_link_optical</gz_frame_id>
-      <topic>world_camera/right_image_raw</topic>
+      <topic>world_camera/right/image_raw</topic>
       <visualize>true</visualize>
       <update_rate>10</update_rate>
       <camera>
-        <camera_info_topic>world_camera/right_camera_info</camera_info_topic>
+        <camera_info_topic>world_camera/right/camera_info</camera_info_topic>
         <horizontal_fov>1.089</horizontal_fov>
         <image>
           <format>R8G8B8</format>

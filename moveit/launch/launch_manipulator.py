@@ -16,12 +16,12 @@ CAMERA_NAME = 'world_camera'
 DESC_PKG = 'manipulator_description'
 MOVEIT_PKG = 'moveit'
 
-
 def generate_launch_description():
     desc_share = get_package_share_directory(DESC_PKG)
     moveit_share = get_package_share_directory(MOVEIT_PKG)
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
     camera_file = xacro.process_file(os.path.join(desc_share, 'urdf', 'camera.urdf.xacro')).toxml()
+    coke_file = os.path.join(moveit_share, 'obstacles_objects', 'coke', 'model.sdf')
     xacro_file = os.path.join(desc_share, 'urdf', 'robot.urdf.xacro')
     controllers_file = os.path.join(moveit_share, 'config', 'ros2_controllers.yaml')
     controllers_file_moveit = os.path.join(moveit_share, 'config', 'moveit_controllers.yaml')
@@ -42,9 +42,8 @@ def generate_launch_description():
         .to_moveit_configs()
     )
 
-    # Чтобы Gazebo находил меши по package://
     gz_resource_path = SetEnvironmentVariable(
-        'GZ_SIM_RESOURCE_PATH', os.path.dirname(desc_share))
+        'GZ_SIM_RESOURCE_PATH', os.path.dirname(desc_share) + ":" + os.path.dirname(moveit_share))
 
     # Gazebo
     gz_sim = IncludeLaunchDescription(
@@ -61,7 +60,25 @@ def generate_launch_description():
         parameters=[moveit_config.robot_description, use_sim_time],
     )
 
-    # Создаёт робота в Gazebo из топика robot_description
+    camera_state_publisher = Node(
+        package='robot_state_publisher',
+        executable='robot_state_publisher',
+        output='screen',
+        parameters=[{'robot_description': camera_file, 'use_sim_time': True}],
+        remappings=[('robot_description', 'camera_description')],
+        name="camera_state_publisher"
+    )
+
+    cam_tf = Node(
+        package='tf2_ros',
+        executable='static_transform_publisher',
+        arguments=['--x', '0.94', '--y', '0', '--z', '0.51',
+                   '--roll', '0', '--pitch', '0.54', '--yaw', '3.14',
+                   '--frame-id', 'base_link',
+                   '--child-frame-id', 'stereo_camera_link'],
+        parameters=[{'use_sim_time': True}],
+    )
+
     spawn_robot = Node(
         package='ros_gz_sim',
         executable='create',
@@ -76,15 +93,34 @@ def generate_launch_description():
         output='screen',
     )
 
+    spawn_coke = Node(
+        package='ros_gz_sim',
+        executable='create',
+        arguments=['-file', coke_file, '-name', "coke", '-x', '0.44', '-y', '0', '-z', '0'],
+        output='screen',
+    )
+
+    stereo_image_processing = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(get_package_share_directory('stereo_image_proc'), 'launch', 'stereo_image_proc.launch.py')),
+        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true', 'disparity_range': '208', 'speckle_size' : '129', 'texture_threshold' : '840', 'uniqueness_ratio' : '2.0'}.items(),
+    )
+
     # Время симуляции
     bridge = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
-        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/left_image_raw@sensor_msgs/msg/Image[gz.msgs.Image', '/world_camera/right_image_raw@sensor_msgs/msg/Image[gz.msgs.Image'],
+        arguments=['/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock', '/world_camera/left/image_raw@sensor_msgs/msg/Image[gz.msgs.Image',
+                   '/world_camera/right/image_raw@sensor_msgs/msg/Image[gz.msgs.Image',
+                   '/world_camera/left/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo',
+                   '/world_camera/right/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo'],
+        parameters=[{
+            'qos_overrides./world_camera/left/camera_info.publisher.durability': 'transient_local',
+            'qos_overrides./world_camera/right/camera_info.publisher.durability': 'transient_local',
+        }],
         output='screen',
     )
 
-    # Контроллеры стартуют по цепочке после появления модели
     joint_state_broadcaster = Node(
         package='controller_manager',
         executable='spawner',
@@ -129,9 +165,13 @@ def generate_launch_description():
         gz_resource_path,
         gz_sim,
         robot_state_publisher,
+        camera_state_publisher,
+        cam_tf,
         bridge,
         spawn_robot,
         spawn_camera,
+        spawn_coke,
+        stereo_image_processing,
         after_spawn,
         after_jsb,
         move_group,
