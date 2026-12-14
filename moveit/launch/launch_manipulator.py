@@ -21,6 +21,7 @@ def generate_launch_description():
     moveit_share = get_package_share_directory(MOVEIT_PKG)
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
     camera_file = xacro.process_file(os.path.join(desc_share, 'urdf', 'camera.urdf.xacro')).toxml()
+    coke_file = os.path.join(moveit_share, 'obstacles', 'coke', 'model.sdf')
     xacro_file = os.path.join(desc_share, 'urdf', 'robot.urdf.xacro')
     controllers_file = os.path.join(moveit_share, 'config', 'ros2_controllers.yaml')
     controllers_file_moveit = os.path.join(moveit_share, 'config', 'moveit_controllers.yaml')
@@ -42,7 +43,7 @@ def generate_launch_description():
     )
 
     gz_resource_path = SetEnvironmentVariable(
-        'GZ_SIM_RESOURCE_PATH', os.path.dirname(desc_share))
+        'GZ_SIM_RESOURCE_PATH', os.path.dirname(desc_share) + ":" + os.path.dirname(moveit_share))
 
     # Gazebo
     gz_sim = IncludeLaunchDescription(
@@ -59,6 +60,25 @@ def generate_launch_description():
         parameters=[moveit_config.robot_description, use_sim_time],
     )
 
+    camera_state_publisher = Node(
+        package='robot_state_publisher',
+        executable='robot_state_publisher',
+        output='screen',
+        parameters=[{'robot_description': camera_file, 'use_sim_time': True}],
+        remappings=[('robot_description', 'camera_description')],
+        name="camera_state_publisher"
+    )
+
+    cam_tf = Node(
+        package='tf2_ros',
+        executable='static_transform_publisher',
+        arguments=['--x', '0.94', '--y', '0', '--z', '0.51',
+                   '--roll', '0', '--pitch', '0.54', '--yaw', '3.14',
+                   '--frame-id', 'base_link',
+                   '--child-frame-id', 'stereo_camera_link'],
+        parameters=[{'use_sim_time': True}],
+    )
+
     spawn_robot = Node(
         package='ros_gz_sim',
         executable='create',
@@ -73,10 +93,17 @@ def generate_launch_description():
         output='screen',
     )
 
+    spawn_coke = Node(
+        package='ros_gz_sim',
+        executable='create',
+        arguments=['-file', coke_file, '-name', "coke", '-x', '0.44', '-y', '0', '-z', '0'],
+        output='screen',
+    )
+
     stereo_image_processing = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
             os.path.join(get_package_share_directory('stereo_image_proc'), 'launch', 'stereo_image_proc.launch.py')),
-        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true'}.items(),
+        launch_arguments={'namespace': 'world_camera', 'use_sim_time': 'true', 'approximate_sync' : 'true', 'disparity_range': '208', 'speckle_size' : '129', 'texture_threshold' : '840', 'uniqueness_ratio' : '2.0'}.items(),
     )
 
     # Время симуляции
@@ -138,9 +165,12 @@ def generate_launch_description():
         gz_resource_path,
         gz_sim,
         robot_state_publisher,
+        camera_state_publisher,
+        cam_tf,
         bridge,
         spawn_robot,
         spawn_camera,
+        spawn_coke,
         stereo_image_processing,
         after_spawn,
         after_jsb,
