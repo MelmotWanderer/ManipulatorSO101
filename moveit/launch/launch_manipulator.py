@@ -21,7 +21,7 @@ def generate_launch_description():
     moveit_share = get_package_share_directory(MOVEIT_PKG)
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
     camera_file = xacro.process_file(os.path.join(desc_share, 'urdf', 'camera.urdf.xacro')).toxml()
-    coke_file = os.path.join(moveit_share, 'obstacles', 'coke', 'model.sdf')
+    coke_file = os.path.join(moveit_share, 'obstacles_objects', 'coke', 'model.sdf')
     xacro_file = os.path.join(desc_share, 'urdf', 'robot.urdf.xacro')
     controllers_file = os.path.join(moveit_share, 'config', 'ros2_controllers.yaml')
     controllers_file_moveit = os.path.join(moveit_share, 'config', 'moveit_controllers.yaml')
