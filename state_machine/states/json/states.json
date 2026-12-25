@@ -1,0 +1,8 @@
+{
+  "states" : [
+    "capturing_state",
+    "finding_object_area_state",
+    "moving_to_area_state",
+    "moving_to"
+  ]
+}

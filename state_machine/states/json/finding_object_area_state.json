@@ -1,0 +1,8 @@
+{
+  "state_name": "finding_object_area_state",
+  "method_name" : "FindingObjectAreaState",
+  "transitions": [
+    ["transition_1", "transition_2"],
+    ["transition_3", "transition_4"]
+  ]
+}

@@ -11,7 +11,7 @@ from moveit_configs_utils import MoveItConfigsBuilder
 import xacro
 
 # Имена подгоните под свой проект
-ROBOT_NAME = 'so101_new_calib'            # то же имя, что при генерации в Setup Assistant
+ROBOT_NAME = 'so101_new_calib'
 CAMERA_NAME = 'world_camera'
 DESC_PKG = 'manipulator_description'
 MOVEIT_PKG = 'moveit'

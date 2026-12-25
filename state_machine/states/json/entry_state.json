@@ -1,0 +1,8 @@
+{
+  "state_name": "entry_state",
+  "method_name" : "EntryState",
+  "transitions": [
+    ["entry", ""],
+    ["transition_2", "end"]
+  ]
+}
