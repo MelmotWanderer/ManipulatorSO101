@@ -1,20 +1,15 @@
 import time
-
 import rclpy
-
 import yasmin
 from yasmin import Blackboard, State, StateMachine
 from yasmin_ros import set_ros_loggers
 from yasmin_ros.yasmin_node import YasminNode
 from yasmin_viewer import YasminViewerPub
 
-from registry import register
-
-@register
-class FindingObjectAreaState(State):
+class RegulationGripState(State):
     def __init__(self) -> None:
-        pass
+        super().__init__(["outcome1", "outcome2"])
     def configure(self) -> None:
         pass
-    def execute(self) -> str:
-        pass
+    def execute(self, blackboard: Blackboard) -> str:
+        return "outcome1"

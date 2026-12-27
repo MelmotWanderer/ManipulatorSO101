@@ -9,12 +9,13 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
 from moveit_configs_utils import MoveItConfigsBuilder
 import xacro
-
 # Имена подгоните под свой проект
 ROBOT_NAME = 'so101_new_calib'
 CAMERA_NAME = 'world_camera'
 DESC_PKG = 'manipulator_description'
 MOVEIT_PKG = 'moveit'
+STATE_MACHINE_PKG = 'state_machine'
+
 
 def generate_launch_description():
     desc_share = get_package_share_directory(DESC_PKG)
@@ -160,7 +161,10 @@ def generate_launch_description():
             use_sim_time,
         ],
     )
-
+    state_machine = Node(
+        package='state_machine',
+        executable='launch_machine.py',
+    )
     return LaunchDescription([
         gz_resource_path,
         gz_sim,
@@ -171,9 +175,10 @@ def generate_launch_description():
         spawn_robot,
         spawn_camera,
         spawn_coke,
-        stereo_image_processing,
         after_spawn,
         after_jsb,
         move_group,
+        stereo_image_processing,
+        state_machine,
         rviz,
     ])

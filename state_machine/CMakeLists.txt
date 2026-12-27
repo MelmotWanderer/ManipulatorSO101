@@ -23,5 +23,11 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 install(DIRECTORY state_machine DESTINATION share/${PROJECT_NAME})
-install(DIRECTORY states DESTINATION share/${PROJECT_NAME})
+install(DIRECTORY manipulator_machine DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS
+  state_machine/launch_machine.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+find_package(ament_cmake_python REQUIRED)
+ament_python_install_package(${PROJECT_NAME})
 ament_package()

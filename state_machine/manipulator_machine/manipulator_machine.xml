@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StateMachine name="manipulator_machine" outcomes="FinalState" start_state="manipulator_machine_entry_point">
+  <StateMachine name="manipulator_machine_entry_point" outcomes="ExitState" start_state="EntryState" x="-1083.67" y="-255.34">
+    <State name="EntryState" type="py" module="state_machine.entry_state" class="EntryState" x="-572.00" y="-122.00">
+      <Transition from="entry" to="ObjectDetectionState" />
+    </State>
+    <State name="ObjectDetectionState" type="py" module="state_machine.object_detection_state" class="ObjectDetectionState" x="-295.00" y="-113.00">
+      <Transition from="outcome1" to="PlanningToObjectState" />
+      <Transition from="outcome2" to="ExitState" to_instance="ExitState-509fa008" />
+    </State>
+    <State name="PlanningToObjectState" type="py" module="state_machine.planning_to_object_state" class="PlanningObjectState" x="-30.00" y="-116.67">
+      <Transition from="outcome1" to="MovingToObjectState" />
+    </State>
+    <State name="MovingToObjectState" type="py" module="state_machine.moving_to_object_state" class="MovingToObjectState" x="214.50" y="-116.83">
+      <Transition from="outcome1" to="RegulationGripState" />
+    </State>
+    <State name="RegulationGripState" type="py" module="state_machine.regulation_grip_state" class="RegulationGripState" x="391.00" y="-106.00">
+      <Transition from="outcome1" to="CapturingState" />
+    </State>
+    <State name="CapturingState" type="py" module="state_machine.capturing_state" class="CapturingState" x="388.00" y="-255.00">
+      <Transition from="outcome1" to="FindingObjectAreaState" />
+    </State>
+    <State name="FindingObjectAreaState" type="py" module="state_machine.fInding_object_area_state" class="FindingObjectAreaState" x="595.00" y="-250.00">
+      <Transition from="outcome1" to="PlanningMoveToAreaState" />
+    </State>
+    <State name="PlanningMoveToAreaState" type="py" module="state_machine.planning_move_to_area_state" class="PlanningMoveToAreaState" x="600.00" y="-111.60">
+      <Transition from="outcome1" to="MovingToAreaState" />
+    </State>
+    <State name="MovingToAreaState" type="py" module="state_machine.moving_to_area_state" class="MovingToAreaState" x="-27.60" y="56.40">
+      <Transition from="outcome1" to="PuttingToAreaState" />
+    </State>
+    <State name="PuttingToAreaState" type="py" module="state_machine.putting_to_area_state" class="PuttingToAreaState" x="610.80" y="61.20">
+      <Transition from="outcome1" to="ObjectDetectionState" />
+    </State>
+    <FinalOutcome name="ExitState" instance_id="ExitState-509fa008" x="-288.59" y="-235.00" />
+    <Transition from="ExitState" to="FinalState" to_instance="FinalState-b99f76e2" />
+  </StateMachine>
+  <FinalOutcome name="FinalState" instance_id="FinalState-b99f76e2" x="-758.44" y="-251.72" />
+</StateMachine>
